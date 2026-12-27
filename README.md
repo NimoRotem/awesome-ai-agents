@@ -1216,6 +1216,7 @@ Open-source Devin alternative
 <details>
 
 ![Image]()
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 ### Category
 Coding, general purpose
 
